@@ -1,14 +1,15 @@
-# ecommerce-xml-feed
+# Google Merchant XML Feed
+
+Turn supplier XML catalogues into validated Google Merchant Center feeds with TypeScript.
+
+[Quick start](#quick-start) · [Supplier import](#import-a-supplier-xml) · [API](#api) · [Türkçe](#türkçe)
 
 [![CI](https://github.com/bahriy-dev/google-merchant-xml-feed/actions/workflows/ci.yml/badge.svg)](https://github.com/bahriy-dev/google-merchant-xml-feed/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6)
 
 **Build Google Merchant Center product feeds (RSS 2.0 XML) and import supplier / dealer XML catalogues in TypeScript.**
 It validates products against Google's product data specification, checks GTIN check digits, reads Turkish and
 European price formats, and streams catalogues of any size.
-
-**[Türkçe açıklama aşağıda ↓](#türkçe)**
 
 ```
 supplier.xml ──▶ importSupplierXml(mapping) ──▶ Product[] ──▶ streamGoogleFeed() ──▶ google-feed.xml
